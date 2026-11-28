@@ -4,6 +4,8 @@ description: 'description: For Personal Reference'
 
 # 🧑‍🏫 My Methodologies
 
+> More short, practical bug bounty tips, payloads and recon tricks from other hunters: [Bug Bounty Tips](https://bugbountytips.org)
+
 {% embed url="https://github.com/xalgord" %}
 
 #### Gathering Breached Credentials
